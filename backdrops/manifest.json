@@ -1,38 +1,38 @@
 {
   "streaming/netflix": {
-    "hash": "2a7b61c5",
+    "hash": "fa8aa1b5",
     "folder": "Streaming Services > Netflix",
     "images": 60,
-    "bytes": 227958,
-    "updatedAt": "2026-12-03T03:32:19.086Z"
+    "bytes": 230240,
+    "updatedAt": "2026-12-04T05:02:49.341Z"
   },
   "streaming/hbo-max": {
-    "hash": "1fab1b9a",
+    "hash": "37eaa631",
     "folder": "Streaming Services > HBO Max",
     "images": 60,
-    "bytes": 261990,
-    "updatedAt": "2026-12-01T22:22:01.809Z"
+    "bytes": 270618,
+    "updatedAt": "2026-12-04T05:02:55.001Z"
   },
   "streaming/apple-tv": {
-    "hash": "cfd4b1c6",
+    "hash": "044b5fc9",
     "folder": "Streaming Services > Apple TV",
     "images": 60,
     "bytes": 296958,
-    "updatedAt": "2026-12-03T03:32:29.944Z"
+    "updatedAt": "2026-12-04T05:03:01.672Z"
   },
   "streaming/disney-plus": {
-    "hash": "580f3298",
+    "hash": "108350cd",
     "folder": "Streaming Services > Disney+",
     "images": 60,
-    "bytes": 239522,
-    "updatedAt": "2026-12-03T03:32:37.184Z"
+    "bytes": 250046,
+    "updatedAt": "2026-12-04T05:03:08.735Z"
   },
   "streaming/prime-video": {
-    "hash": "cdc41a85",
+    "hash": "baa65f0c",
     "folder": "Streaming Services > Amazon Prime",
     "images": 60,
-    "bytes": 245478,
-    "updatedAt": "2026-12-03T03:32:44.416Z"
+    "bytes": 234606,
+    "updatedAt": "2026-12-04T05:03:15.124Z"
   },
   "streaming/paramount-plus": {
     "hash": "6a0077ff",
@@ -42,137 +42,137 @@
     "updatedAt": "2026-12-03T03:32:51.289Z"
   },
   "streaming/hulu": {
-    "hash": "e849ddbb",
+    "hash": "99a7cc9a",
     "folder": "Streaming Services > Hulu",
     "images": 60,
-    "bytes": 308542,
-    "updatedAt": "2026-12-03T03:32:58.144Z"
+    "bytes": 301552,
+    "updatedAt": "2026-12-04T05:03:25.571Z"
   },
   "streaming/crunchyroll": {
-    "hash": "8bc8cda2",
+    "hash": "3b509179",
     "folder": "Streaming Services > Crunchyroll",
     "images": 60,
-    "bytes": 363160,
-    "updatedAt": "2026-12-01T22:22:54.898Z"
+    "bytes": 353620,
+    "updatedAt": "2026-12-04T05:03:29.586Z"
   },
   "streaming/peacock": {
-    "hash": "47ee882a",
+    "hash": "afe22d40",
     "folder": "Streaming Services > Peacock",
     "images": 60,
-    "bytes": 285988,
-    "updatedAt": "2026-12-03T03:33:06.911Z"
+    "bytes": 259118,
+    "updatedAt": "2026-12-04T05:03:33.632Z"
   },
   "discover/trending-shows": {
-    "hash": "f5660772",
+    "hash": "d20189fa",
     "folder": "‎Discover > Trending Shows",
     "images": 60,
-    "bytes": 307342,
-    "updatedAt": "2026-12-03T03:31:27.989Z"
+    "bytes": 301648,
+    "updatedAt": "2026-12-04T05:01:40.035Z"
   },
   "discover/trending-movies": {
-    "hash": "1e1036ab",
+    "hash": "19fd81bf",
     "folder": "‎Discover > Trending Movies",
     "images": 60,
-    "bytes": 316498,
-    "updatedAt": "2026-12-03T03:31:35.432Z"
+    "bytes": 332254,
+    "updatedAt": "2026-12-04T05:01:52.584Z"
   },
   "discover/popular-shows": {
-    "hash": "bfe75d14",
+    "hash": "aad72158",
     "folder": "‎Discover > Popular Shows",
     "images": 60,
-    "bytes": 312568,
-    "updatedAt": "2026-12-03T03:31:43.516Z"
+    "bytes": 310430,
+    "updatedAt": "2026-12-04T05:02:02.097Z"
   },
   "discover/popular-movies": {
-    "hash": "f8095c7d",
+    "hash": "b341040b",
     "folder": "‎Discover > Popular Movies",
     "images": 60,
-    "bytes": 289458,
-    "updatedAt": "2026-12-03T03:31:48.202Z"
+    "bytes": 296314,
+    "updatedAt": "2026-12-04T05:02:08.948Z"
   },
   "discover/top-rated": {
-    "hash": "c0f1bf8f",
+    "hash": "01a80b1a",
     "folder": "‎Discover > Top Rated",
     "images": 60,
     "bytes": 317958,
-    "updatedAt": "2026-12-03T03:32:04.479Z"
+    "updatedAt": "2026-12-04T05:02:29.270Z"
   },
   "discover/coming-soon-shows": {
-    "hash": "ce54cebd",
+    "hash": "1daf3a02",
     "folder": "‎Discover > Coming Soon Shows",
-    "images": 43,
-    "bytes": 251380,
-    "updatedAt": "2026-12-03T03:32:09.332Z"
+    "images": 44,
+    "bytes": 254218,
+    "updatedAt": "2026-12-04T05:02:35.223Z"
   },
   "discover/coming-soon-movies": {
-    "hash": "79130429",
+    "hash": "d7e26e74",
     "folder": "‎Discover > Coming Soon Movies",
     "images": 60,
-    "bytes": 268620,
-    "updatedAt": "2026-12-03T03:32:14.131Z"
+    "bytes": 273198,
+    "updatedAt": "2026-12-04T05:02:42.168Z"
   },
   "genres/action": {
-    "hash": "0901f4d1",
+    "hash": "f5b420d1",
     "folder": "Genres > Action",
     "images": 60,
     "bytes": 306510,
-    "updatedAt": "2026-12-03T03:33:14.121Z"
+    "updatedAt": "2026-12-04T05:03:39.966Z"
   },
   "genres/animation": {
-    "hash": "9fefcc52",
+    "hash": "fd75517d",
     "folder": "Genres > Animation",
     "images": 60,
     "bytes": 370030,
-    "updatedAt": "2026-12-03T03:33:20.623Z"
+    "updatedAt": "2026-12-04T05:03:46.037Z"
   },
   "genres/anime": {
-    "hash": "538829c1",
+    "hash": "3b903e9d",
     "folder": "Genres > Anime",
     "images": 60,
-    "bytes": 413722,
-    "updatedAt": "2026-12-03T03:33:36.718Z"
+    "bytes": 419322,
+    "updatedAt": "2026-12-04T05:04:01.866Z"
   },
   "genres/comedy": {
-    "hash": "b155884b",
+    "hash": "800ee4c1",
     "folder": "Genres > Comedy",
     "images": 60,
-    "bytes": 323542,
-    "updatedAt": "2026-12-03T03:33:44.061Z"
+    "bytes": 327684,
+    "updatedAt": "2026-12-04T05:04:09.708Z"
   },
   "genres/documentary": {
-    "hash": "e64b320e",
+    "hash": "8e670fac",
     "folder": "Genres > Documentary",
     "images": 60,
-    "bytes": 262556,
-    "updatedAt": "2026-12-03T03:33:51.437Z"
+    "bytes": 251352,
+    "updatedAt": "2026-12-04T05:04:17.807Z"
   },
   "genres/drama": {
-    "hash": "7da88e03",
+    "hash": "1584ea3c",
     "folder": "Genres > Drama",
     "images": 60,
-    "bytes": 259506,
-    "updatedAt": "2026-12-03T03:33:58.492Z"
+    "bytes": 248486,
+    "updatedAt": "2026-12-04T05:04:24.897Z"
   },
   "genres/family": {
-    "hash": "b2d5158f",
+    "hash": "09fac187",
     "folder": "Genres > Family",
     "images": 60,
-    "bytes": 350966,
-    "updatedAt": "2026-12-03T03:34:06.300Z"
+    "bytes": 339150,
+    "updatedAt": "2026-12-04T05:04:33.407Z"
   },
   "genres/horror": {
-    "hash": "9c3f43bf",
+    "hash": "3e073b70",
     "folder": "Genres > Horror",
     "images": 60,
-    "bytes": 254942,
-    "updatedAt": "2026-12-03T03:34:13.543Z"
+    "bytes": 253674,
+    "updatedAt": "2026-12-04T05:04:41.099Z"
   },
   "genres/korean": {
-    "hash": "0ba98d22",
+    "hash": "75e78846",
     "folder": "Genres > Korean",
     "images": 60,
-    "bytes": 321728,
-    "updatedAt": "2026-12-03T03:34:20.634Z"
+    "bytes": 315818,
+    "updatedAt": "2026-12-04T05:04:48.171Z"
   },
   "genres/mystery": {
     "hash": "56af38aa",
@@ -182,11 +182,11 @@
     "updatedAt": "2026-12-01T22:24:37.950Z"
   },
   "genres/romance": {
-    "hash": "20920142",
+    "hash": "42004620",
     "folder": "Genres > Romance",
     "images": 60,
-    "bytes": 311194,
-    "updatedAt": "2026-12-03T03:34:28.819Z"
+    "bytes": 311794,
+    "updatedAt": "2026-12-04T05:04:55.512Z"
   },
   "genres/sci-fi": {
     "hash": "dfca25a0",
@@ -196,10 +196,10 @@
     "updatedAt": "2026-12-01T22:24:48.473Z"
   },
   "genres/thriller": {
-    "hash": "93bf5cb2",
+    "hash": "df1c1b0b",
     "folder": "Genres > Thriller",
     "images": 60,
-    "bytes": 251298,
-    "updatedAt": "2026-12-03T03:34:38.986Z"
+    "bytes": 242434,
+    "updatedAt": "2026-12-04T05:05:05.028Z"
   }
 }
