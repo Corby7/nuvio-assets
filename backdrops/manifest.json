@@ -91,25 +91,25 @@
     "updatedAt": "2026-12-05T13:03:18.258Z"
   },
   "discover/top-rated": {
-    "hash": "01a80b1a",
+    "hash": "a78a456a",
     "folder": "‎Discover > Top Rated",
     "images": 60,
-    "bytes": 317958,
-    "updatedAt": "2026-12-04T05:02:29.270Z"
+    "bytes": 317956,
+    "updatedAt": "2026-12-06T12:59:19.767Z"
   },
   "discover/coming-soon-shows": {
-    "hash": "09832e8e",
+    "hash": "dcb0f953",
     "folder": "‎Discover > Coming Soon Shows",
-    "images": 45,
-    "bytes": 250550,
-    "updatedAt": "2026-12-05T13:03:38.792Z"
+    "images": 46,
+    "bytes": 241424,
+    "updatedAt": "2026-12-06T12:59:26.238Z"
   },
   "discover/coming-soon-movies": {
-    "hash": "688925bc",
+    "hash": "bbf55361",
     "folder": "‎Discover > Coming Soon Movies",
     "images": 60,
-    "bytes": 299662,
-    "updatedAt": "2026-12-05T13:03:42.384Z"
+    "bytes": 307296,
+    "updatedAt": "2026-12-06T12:59:31.728Z"
   },
   "genres/action": {
     "hash": "9c82c26e",
