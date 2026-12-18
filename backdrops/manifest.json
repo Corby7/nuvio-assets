@@ -21,18 +21,18 @@
     "updatedAt": "2026-12-17T10:51:29.129Z"
   },
   "streaming/disney-plus": {
-    "hash": "d80e11a2",
+    "hash": "42f3ed99",
     "folder": "Streaming Services > Disney+",
     "images": 60,
     "bytes": 260770,
-    "updatedAt": "2026-12-17T10:51:42.391Z"
+    "updatedAt": "2026-12-18T10:24:33.851Z"
   },
   "streaming/prime-video": {
-    "hash": "7570b0d4",
+    "hash": "3f50e95b",
     "folder": "Streaming Services > Amazon Prime",
     "images": 60,
-    "bytes": 252632,
-    "updatedAt": "2026-12-17T10:51:50.125Z"
+    "bytes": 252672,
+    "updatedAt": "2026-12-18T10:24:38.351Z"
   },
   "streaming/paramount-plus": {
     "hash": "4c903fbe",
@@ -63,25 +63,25 @@
     "updatedAt": "2026-12-17T10:52:42.965Z"
   },
   "discover/trending-shows": {
-    "hash": "79df7697",
+    "hash": "447605bc",
     "folder": "‎Discover > Trending Shows",
     "images": 60,
-    "bytes": 340922,
-    "updatedAt": "2026-12-17T10:50:05.119Z"
+    "bytes": 302316,
+    "updatedAt": "2026-12-18T10:23:48.398Z"
   },
   "discover/trending-movies": {
-    "hash": "c2fabd30",
+    "hash": "6b7023a2",
     "folder": "‎Discover > Trending Movies",
     "images": 60,
-    "bytes": 251090,
-    "updatedAt": "2026-12-17T10:50:12.819Z"
+    "bytes": 235832,
+    "updatedAt": "2026-12-18T10:23:53.024Z"
   },
   "discover/popular-shows": {
-    "hash": "a72633e0",
+    "hash": "93b6c90c",
     "folder": "‎Discover > Popular Shows",
     "images": 60,
-    "bytes": 314150,
-    "updatedAt": "2026-12-17T10:50:21.505Z"
+    "bytes": 308052,
+    "updatedAt": "2026-12-18T10:23:58.483Z"
   },
   "discover/popular-movies": {
     "hash": "12b3cc0b",
@@ -91,25 +91,25 @@
     "updatedAt": "2026-12-17T10:50:27.608Z"
   },
   "discover/top-rated": {
-    "hash": "5f846d17",
+    "hash": "ae8bf38c",
     "folder": "‎Discover > Top Rated",
     "images": 60,
     "bytes": 339150,
-    "updatedAt": "2026-12-17T10:50:44.375Z"
+    "updatedAt": "2026-12-18T10:24:16.072Z"
   },
   "discover/coming-soon-shows": {
-    "hash": "47ca513a",
+    "hash": "96cc902a",
     "folder": "‎Discover > Coming Soon Shows",
     "images": 51,
-    "bytes": 249270,
-    "updatedAt": "2026-12-17T10:50:50.321Z"
+    "bytes": 253072,
+    "updatedAt": "2026-12-18T10:24:22.726Z"
   },
   "discover/coming-soon-movies": {
-    "hash": "2d112797",
+    "hash": "7eaa8d94",
     "folder": "‎Discover > Coming Soon Movies",
     "images": 60,
-    "bytes": 321684,
-    "updatedAt": "2026-12-17T10:50:55.093Z"
+    "bytes": 332516,
+    "updatedAt": "2026-12-18T10:24:26.860Z"
   },
   "genres/action": {
     "hash": "70fbbd05",
