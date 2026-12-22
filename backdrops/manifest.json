@@ -77,11 +77,11 @@
     "updatedAt": "2026-12-21T11:36:42.166Z"
   },
   "discover/popular-shows": {
-    "hash": "614d2784",
+    "hash": "aeba5638",
     "folder": "‎Discover > Popular Shows",
     "images": 60,
     "bytes": 321412,
-    "updatedAt": "2026-12-21T11:36:51.074Z"
+    "updatedAt": "2026-12-22T11:07:27.920Z"
   },
   "discover/popular-movies": {
     "hash": "b090b1bb",
@@ -91,25 +91,25 @@
     "updatedAt": "2026-12-21T11:36:55.904Z"
   },
   "discover/top-rated": {
-    "hash": "7270bbc7",
+    "hash": "bd37eb79",
     "folder": "‎Discover > Top Rated",
     "images": 60,
-    "bytes": 330604,
-    "updatedAt": "2026-12-20T09:58:46.811Z"
+    "bytes": 343196,
+    "updatedAt": "2026-12-22T11:07:44.076Z"
   },
   "discover/coming-soon-shows": {
-    "hash": "9587e578",
+    "hash": "c308b5ff",
     "folder": "‎Discover > Coming Soon Shows",
     "images": 53,
-    "bytes": 236254,
-    "updatedAt": "2026-12-21T11:37:20.964Z"
+    "bytes": 236196,
+    "updatedAt": "2026-12-22T11:07:50.224Z"
   },
   "discover/coming-soon-movies": {
-    "hash": "7d5233fe",
+    "hash": "c0ab0a97",
     "folder": "‎Discover > Coming Soon Movies",
     "images": 60,
-    "bytes": 337864,
-    "updatedAt": "2026-12-21T11:37:26.533Z"
+    "bytes": 337912,
+    "updatedAt": "2026-12-22T11:07:53.815Z"
   },
   "genres/action": {
     "hash": "ba58c569",
